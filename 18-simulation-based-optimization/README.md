@@ -1,7 +1,13 @@
 # Simulation based optimization
 
-Choose reception staffing by simulation.
+## Project brief · Transport
 
-**Validation.** Use common scenarios and validate on fresh draws.
+[Select ticket desk staffing by simulation](01-transport/README.md)
 
-[Roadmap](../README.md) · Next → [Game theory](../19-game-theory/README.md)
+**Validation** — Compare queues using matched arrival streams.
+
+[Additional project brief](../PRACTICE.md#case-18)
+
+Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
+
+[Project directory](../README.md) · Next → [Game theory](../19-game-theory/README.md)

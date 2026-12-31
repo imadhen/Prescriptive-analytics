@@ -1,7 +1,13 @@
 # Stochastic optimization
 
-Plan capacity before demand is known.
+## Project brief · Retail
 
-**Validation.** Evaluate recourse costs on unseen scenarios.
+[Order stock before seasonal demand is known](01-retail/README.md)
 
-[Roadmap](../README.md) · Next → [Robust optimization](../07-robust-optimization/README.md)
+**Validation** — Evaluate shortage costs on fresh scenarios.
+
+[Additional project brief](../PRACTICE.md#case-06)
+
+Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
+
+[Project directory](../README.md) · Next → [Robust optimization](../07-robust-optimization/README.md)

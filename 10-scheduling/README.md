@@ -1,7 +1,13 @@
 # Scheduling
 
-Assign shifts to meet hourly demand.
+## Project brief · Healthcare operations
 
-**Validation.** Check rest intervals and overlapping shifts.
+[Schedule clinic shifts](01-healthcare-operations/README.md)
 
-[Roadmap](../README.md) · Next → [Routing and transportation](../11-routing-and-transportation/README.md)
+**Validation** — Check skill coverage and rest constraints.
+
+[Additional project brief](../PRACTICE.md#case-10)
+
+Study reference in the private Mathematics repository — `operations-research/README.md`.
+
+[Project directory](../README.md) · Next → [Routing and transportation](../11-routing-and-transportation/README.md)

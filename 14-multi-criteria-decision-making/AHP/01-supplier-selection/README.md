@@ -1,14 +1,36 @@
 # Supplier selection
 
-Compare two suppliers on affordability and reliability.
+[All AHP cases](../README.md) · Procurement · Synthetic data
 
-[All AHP cases](../README.md)
+## Business problem
 
-## Reproduce the synthetic example
+Procurement needs to choose between two eligible suppliers.
+
+## Objective
+
+Compare affordability and reliability.
+
+## Dataset
+
+[Pairwise judgments](data/raw/sample.csv) favor A on reliability and B on affordability.
+
+## Data preparation
+
+Check positive ratios and convert each comparison to [local priorities](data/processed/sample.csv).
+
+## Methodology
+
+Weight reliability twice as heavily as affordability, then compare weighted priorities.
+
+## Mathematical reference
+
+Private Mathematics repository — `multi-criteria-decision-making/README.md`.
+
+## Implementation
 
 From this directory run `python src/ahp.py` and `python -m unittest discover -s tests` with Python 3. The script defaults reproduce the [input ratios](data/raw/sample.csv) directly. Compare the [local priorities](data/processed/sample.csv), [sensitivity table](visualizations/README.md) and [decision memo](reports/executive-summary.md).
 
-## Notebook sequence
+### Notebook sequence
 
 1. [business understanding](notebooks/01-business-understanding.ipynb)
 2. [data understanding](notebooks/02-data-understanding.ipynb)
@@ -18,3 +40,19 @@ From this directory run `python src/ahp.py` and `python -m unittest discover -s 
 6. [results interpretation](notebooks/06-results-interpretation.ipynb)
 7. [sensitivity analysis](notebooks/07-sensitivity-analysis.ipynb)
 8. [business recommendations](notebooks/08-business-recommendations.ipynb)
+
+## Results
+
+A scores 58.33% and B scores 41.67%.
+
+## Validation
+
+The suppliers tie when reliability carries 50% of total weight. The tests check both sides of this threshold.
+
+## Recommendations
+
+Choose A while reliability carries more than half of total weight.
+
+## Limitations
+
+The ratios are illustrative. Verify eligibility and obtain judgments from procurement before deciding.

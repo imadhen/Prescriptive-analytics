@@ -1,7 +1,13 @@
 # Resource allocation
 
-Distribute cleaning hours across floors.
+## Project brief · Education
 
-**Validation.** Check coverage and workload limits.
+[Allocate tutoring hours across classes](01-education/README.md)
 
-[Roadmap](../README.md) · Next → [Inventory optimization](../09-inventory-optimization/README.md)
+**Validation** — Check minimum coverage for every class.
+
+[Additional project brief](../PRACTICE.md#case-08)
+
+Study reference in the private Mathematics repository — `operations-research/README.md`.
+
+[Project directory](../README.md) · Next → [Inventory optimization](../09-inventory-optimization/README.md)

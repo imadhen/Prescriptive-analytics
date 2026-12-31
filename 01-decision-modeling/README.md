@@ -1,7 +1,13 @@
 # Decision modeling
 
-Define a hotel staffing decision with costs and service targets.
+## Project brief · Public services
 
-**Validation.** Separate controllable choices from uncertain arrivals.
+[Choose service desk capacity](01-public-services/README.md)
 
-[Roadmap](../README.md) · Next → [Linear optimization](../02-linear-optimization/README.md)
+**Validation** — Specify waiting targets and staffing limits.
+
+[Additional project brief](../PRACTICE.md#case-01)
+
+Study reference in the private Mathematics repository — `decision-theory/README.md`.
+
+[Project directory](../README.md) · Next → [Linear optimization](../02-linear-optimization/README.md)

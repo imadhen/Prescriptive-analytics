@@ -1,7 +1,13 @@
 # Fuzzy decision making
 
-Model imprecise service ratings with fuzzy numbers.
+## Project brief · Engineering
 
-**Validation.** Vary membership boundaries and compare rankings.
+[Evaluate sites using imprecise ratings](01-engineering/README.md)
 
-[Roadmap](../README.md) · Next → [Decision under uncertainty](../16-decision-under-uncertainty/README.md)
+**Validation** — Vary membership functions and inspect ranking changes.
+
+[Additional project brief](../PRACTICE.md#case-15)
+
+Study reference in the private Mathematics repository — `fuzzy-mathematics/README.md`.
+
+[Project directory](../README.md) · Next → [Decision under uncertainty](../16-decision-under-uncertainty/README.md)

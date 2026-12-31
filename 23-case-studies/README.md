@@ -1,7 +1,13 @@
 # Case studies
 
-Write a decision memo for hotel operations.
+## Project brief · Public services
 
-**Validation.** Include alternatives, constraints and conditions for reversal.
+[Recommend a waste collection plan](01-public-services/README.md)
 
-[Roadmap](../README.md)
+**Validation** — Check route duration and missed collections.
+
+[Additional project brief](../PRACTICE.md#case-23)
+
+Study reference in the private Mathematics repository — `decision-theory/README.md`.
+
+[Project directory](../README.md)

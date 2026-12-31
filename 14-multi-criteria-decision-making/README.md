@@ -1,9 +1,7 @@
 # Multi criteria decision making
 
-Rank suppliers using explicit trade-offs.
+[Explore five AHP applications](AHP/README.md), including the worked supplier selection project.
 
-**Validation.** Check consistency and ranking stability.
+Study reference in the private Mathematics repository — `multi-criteria-decision-making/README.md`.
 
-[Roadmap](../README.md) · Next → [Fuzzy decision making](../15-fuzzy-decision-making/README.md)
-
-[Explore the five AHP applications](AHP/README.md)
+[Project directory](../README.md) · Next → [Fuzzy decision making](../15-fuzzy-decision-making/README.md)

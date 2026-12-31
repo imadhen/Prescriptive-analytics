@@ -1,7 +1,13 @@
 # Decision validation
 
-Backtest a proposed inventory policy.
+## Project brief · Retail
 
-**Validation.** Compare costs and service against the existing policy.
+[Backtest a replenishment policy](01-retail/README.md)
 
-[Roadmap](../README.md) · Next → [Case studies](../23-case-studies/README.md)
+**Validation** — Replay identical demand against the current policy.
+
+[Additional project brief](../PRACTICE.md#case-22)
+
+Study reference in the private Mathematics repository — `decision-theory/README.md`.
+
+[Project directory](../README.md) · Next → [Case studies](../23-case-studies/README.md)

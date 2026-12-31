@@ -1,7 +1,13 @@
 # Revenue management
 
-Reserve rooms for later high-value bookings.
+## Project brief · Air travel
 
-**Validation.** Compare with first-come allocation.
+[Protect seats for later demand](01-air-travel/README.md)
 
-[Roadmap](../README.md) · Next → [Pricing optimization](../13-pricing-optimization/README.md)
+**Validation** — Compare revenue with first-come allocation.
+
+[Additional project brief](../PRACTICE.md#case-12)
+
+Study reference in the private Mathematics repository — `operations-research/README.md`.
+
+[Project directory](../README.md) · Next → [Pricing optimization](../13-pricing-optimization/README.md)

@@ -2,6 +2,12 @@
 
 [Project directory](../README.md)
 
+## Study the technique
+
+[Methodology](00-methodology/README.md) · Preference weights · [Checklist](00-methodology/checklists/review.md) · [Practice](00-methodology/practice/README.md)
+
+## Apply it
+
 - **Finance** · [Rank investment proposals with AHP](AHP/02-investment-selection/README.md) · Brief
 - **Logistics** · [Select a freight supplier with AHP](AHP/01-supplier-selection/README.md) · Worked project
 

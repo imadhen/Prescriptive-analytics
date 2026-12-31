@@ -1,6 +1,6 @@
 # Project title
 
-**Industry** · **Technique** · **Status**
+**Finance or Logistics** · **Technique** · **Status**
 
 ## Business problem
 

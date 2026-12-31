@@ -1,10 +1,10 @@
-# Supplier selection
+# Freight supplier selection
 
-[All AHP cases](../README.md) · Procurement · Synthetic data
+[All AHP cases](../README.md) · Logistics · Synthetic data
 
 ## Business problem
 
-Procurement needs to choose between two eligible suppliers.
+The logistics team needs to choose between two eligible freight suppliers.
 
 ## Objective
 

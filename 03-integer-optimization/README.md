@@ -1,13 +1,12 @@
 # Integer optimization
 
-## Project brief · Energy
+[Project directory](../README.md)
 
-[Select renewable projects under a fixed budget](01-energy/README.md)
+- **Finance** · [Select capital projects under a fixed budget](01-finance/README.md) · Brief
+- **Logistics** · [Select distribution centers to open](02-logistics/README.md) · Brief
 
-**Validation** — Enforce indivisible investments and project dependencies.
+**Validation** — Enforce indivisible choices and dependencies.
 
-[Additional project brief](../PRACTICE.md#case-03)
+Private Mathematics repository · `operations-research/README.md`
 
-Study reference in the private Mathematics repository — `operations-research/README.md`.
-
-[Project directory](../README.md) · Next → [Nonlinear optimization](../04-nonlinear-optimization/README.md)
+[Next technique](../04-nonlinear-optimization/README.md)

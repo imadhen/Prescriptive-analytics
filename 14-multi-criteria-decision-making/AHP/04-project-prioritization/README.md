@@ -1,7 +1,5 @@
-# Project prioritization
+# Prioritize capital projects
 
-Prioritize proposals by impact, effort and delivery risk.
+[All AHP projects](../README.md) · Finance · Project brief
 
-[All AHP cases](../README.md)
-
-Screen infeasible alternatives first. Record pairwise judgments and their sources, check consistency, then vary the most influential weight to find the point at which the ranking changes.
+Compare discounted cash flows, funding requirements and downside risk. Screen infeasible alternatives, record pairwise judgments, check consistency and vary the most influential weight to find a ranking reversal.

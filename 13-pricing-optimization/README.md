@@ -1,13 +1,12 @@
 # Pricing optimization
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Choose markdowns for seasonal inventory](01-retail/README.md)
+- **Finance** · [Set transaction fees under demand uncertainty](01-finance/README.md) · Brief
+- **Logistics** · [Set freight rates under demand uncertainty](02-logistics/README.md) · Brief
 
-**Validation** — Test demand uncertainty and remaining stock.
+**Validation** — Stress-test the demand response.
 
-[Additional project brief](../PRACTICE.md#case-13)
+Private Mathematics repository · `mathematical-optimization/README.md`
 
-Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
-
-[Project directory](../README.md) · Next → [Multi criteria decision making](../14-multi-criteria-decision-making/README.md)
+[Next technique](../14-multi-criteria-decision-making/README.md)

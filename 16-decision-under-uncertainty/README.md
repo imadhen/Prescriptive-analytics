@@ -1,13 +1,12 @@
 # Decision under uncertainty
 
-## Project brief · Energy
+[Project directory](../README.md)
 
-[Compare expansion plans under uncertain load](01-energy/README.md)
+- **Finance** · [Compare funding plans under uncertain rates](01-finance/README.md) · Brief
+- **Logistics** · [Compare fleet expansion plans under uncertain demand](02-logistics/README.md) · Brief
 
-**Validation** — Check regret across demand scenarios.
+**Validation** — Calculate regret across scenarios.
 
-[Additional project brief](../PRACTICE.md#case-16)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Risk analysis](../17-risk-analysis/README.md)
+[Next technique](../17-risk-analysis/README.md)

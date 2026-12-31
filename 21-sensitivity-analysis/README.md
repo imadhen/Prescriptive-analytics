@@ -1,13 +1,12 @@
 # Sensitivity analysis
 
-## Project brief · Agriculture
+[Project directory](../README.md)
 
-[Assess how water limits affect crop allocation](01-agriculture/README.md)
+- **Finance** · [Assess funding allocation under changing rates](01-finance/README.md) · Brief
+- **Logistics** · [Assess routing costs under changing fuel prices](02-logistics/README.md) · Brief
 
-**Validation** — Reoptimize under tighter and looser water budgets.
+**Validation** — Reoptimize across a range of input values.
 
-[Additional project brief](../PRACTICE.md#case-21)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Decision validation](../22-decision-validation/README.md)
+[Next technique](../22-decision-validation/README.md)

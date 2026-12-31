@@ -1,13 +1,12 @@
 # Resource allocation
 
-## Project brief · Education
+[Project directory](../README.md)
 
-[Allocate tutoring hours across classes](01-education/README.md)
+- **Finance** · [Allocate collection staff hours](01-finance/README.md) · Brief
+- **Logistics** · [Allocate dock capacity across carriers](02-logistics/README.md) · Brief
 
-**Validation** — Check minimum coverage for every class.
+**Validation** — Verify minimum coverage and total hours.
 
-[Additional project brief](../PRACTICE.md#case-08)
+Private Mathematics repository · `operations-research/README.md`
 
-Study reference in the private Mathematics repository — `operations-research/README.md`.
-
-[Project directory](../README.md) · Next → [Inventory optimization](../09-inventory-optimization/README.md)
+[Next technique](../09-inventory-optimization/README.md)

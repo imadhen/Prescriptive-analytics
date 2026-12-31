@@ -1,7 +1,14 @@
-# Multi criteria decision making
+# Multi-criteria decision making
 
-[Explore five AHP applications](AHP/README.md), including the worked supplier selection project.
+[Project directory](../README.md)
 
-Study reference in the private Mathematics repository — `multi-criteria-decision-making/README.md`.
+- **Finance** · [Rank investment proposals with AHP](AHP/02-investment-selection/README.md) · Brief
+- **Logistics** · [Select a freight supplier with AHP](AHP/01-supplier-selection/README.md) · Worked project
 
-[Project directory](../README.md) · Next → [Fuzzy decision making](../15-fuzzy-decision-making/README.md)
+[All five AHP projects](AHP/README.md)
+
+**Validation** — Vary criterion weights and inspect rank reversals.
+
+Private Mathematics repository · `multi-criteria-decision-making/README.md`
+
+[Next technique](../15-fuzzy-decision-making/README.md)

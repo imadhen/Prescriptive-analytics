@@ -1,13 +1,12 @@
 # Risk analysis
 
-## Project brief · Supply chain
+[Project directory](../README.md)
 
-[Measure losses from supplier disruptions](01-supply-chain/README.md)
+- **Finance** · [Measure liquidity shortfalls under stress](01-finance/README.md) · Brief
+- **Logistics** · [Measure losses from supplier disruptions](02-logistics/README.md) · Brief
 
-**Validation** — Stress-test simultaneous delays.
+**Validation** — Stress-test correlated shocks.
 
-[Additional project brief](../PRACTICE.md#case-17)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Simulation based optimization](../18-simulation-based-optimization/README.md)
+[Next technique](../18-simulation-based-optimization/README.md)

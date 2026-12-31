@@ -1,7 +1,5 @@
-# Technology selection
+# Select warehouse routing software
 
-Select platforms by integration effort, support and operating cost.
+[All AHP projects](../README.md) · Logistics · Project brief
 
-[All AHP cases](../README.md)
-
-Screen infeasible alternatives first. Record pairwise judgments and their sources, check consistency, then vary the most influential weight to find the point at which the ranking changes.
+Compare route quality, integration cost and dispatch reliability. Screen infeasible alternatives, record pairwise judgments, check consistency and vary the most influential weight to find a ranking reversal.

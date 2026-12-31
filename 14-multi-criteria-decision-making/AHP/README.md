@@ -1,9 +1,9 @@
 # Analytic Hierarchy Process
 
-The supplier example is worked through. The remaining cases are project briefs.
+[Multi-criteria decision making](../README.md)
 
-- [supplier selection](01-supplier-selection/README.md)
-- [investment selection](02-investment-selection/README.md)
-- [business location selection](03-business-location-selection/README.md)
-- [project prioritization](04-project-prioritization/README.md)
-- [technology selection](05-technology-selection/README.md)
+- Logistics · [Select a freight supplier](01-supplier-selection/README.md) · Worked project
+- Finance · [Rank investment proposals](02-investment-selection/README.md) · Brief
+- Logistics · [Choose a distribution hub](03-business-location-selection/README.md) · Brief
+- Finance · [Prioritize capital projects](04-project-prioritization/README.md) · Brief
+- Logistics · [Select warehouse routing software](05-technology-selection/README.md) · Brief

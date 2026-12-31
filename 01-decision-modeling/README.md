@@ -1,13 +1,12 @@
 # Decision modeling
 
-## Project brief · Public services
+[Project directory](../README.md)
 
-[Choose service desk capacity](01-public-services/README.md)
+- **Finance** · [Choose a cash reserve target](01-finance/README.md) · Brief
+- **Logistics** · [Choose a depot service level](02-logistics/README.md) · Brief
 
-**Validation** — Specify waiting targets and staffing limits.
+**Validation** — Specify the cost of shortfalls and idle capacity.
 
-[Additional project brief](../PRACTICE.md#case-01)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Linear optimization](../02-linear-optimization/README.md)
+[Next technique](../02-linear-optimization/README.md)

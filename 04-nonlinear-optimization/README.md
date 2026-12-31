@@ -1,13 +1,12 @@
 # Nonlinear optimization
 
-## Project brief · Engineering
+[Project directory](../README.md)
 
-[Choose operating speed to minimize energy per unit](01-engineering/README.md)
+- **Finance** · [Minimize funding costs with tiered rates](01-finance/README.md) · Brief
+- **Logistics** · [Choose fuel-efficient operating speeds](02-logistics/README.md) · Brief
 
-**Validation** — Compare interior solutions with both operating limits.
+**Validation** — Compare interior solutions with feasible boundaries.
 
-[Additional project brief](../PRACTICE.md#case-04)
+Private Mathematics repository · `mathematical-optimization/README.md`
 
-Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
-
-[Project directory](../README.md) · Next → [Multi objective optimization](../05-multi-objective-optimization/README.md)
+[Next technique](../05-multi-objective-optimization/README.md)

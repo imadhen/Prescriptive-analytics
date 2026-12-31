@@ -1,13 +1,12 @@
 # Routing and transportation
 
-## Project brief · Logistics
+[Project directory](../README.md)
 
-[Route deliveries within time windows](01-logistics/README.md)
+- **Finance** · [Plan cash transfers between branches](01-finance/README.md) · Brief
+- **Logistics** · [Route deliveries within time windows](02-logistics/README.md) · Brief
 
-**Validation** — Replay travel and unloading times.
+**Validation** — Check flow conservation and transfer limits.
 
-[Additional project brief](../PRACTICE.md#case-11)
+Private Mathematics repository · `operations-research/README.md`
 
-Study reference in the private Mathematics repository — `operations-research/README.md`.
-
-[Project directory](../README.md) · Next → [Revenue management](../12-revenue-management/README.md)
+[Next technique](../12-revenue-management/README.md)

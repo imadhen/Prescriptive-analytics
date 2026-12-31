@@ -1,13 +1,12 @@
 # Decision validation
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Backtest a replenishment policy](01-retail/README.md)
+- **Finance** · [Backtest a treasury reserve policy](01-finance/README.md) · Brief
+- **Logistics** · [Backtest a replenishment policy](02-logistics/README.md) · Brief
 
 **Validation** — Replay identical demand against the current policy.
 
-[Additional project brief](../PRACTICE.md#case-22)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Case studies](../23-case-studies/README.md)
+[Next technique](../23-case-studies/README.md)

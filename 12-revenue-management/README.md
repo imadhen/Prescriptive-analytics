@@ -1,13 +1,12 @@
 # Revenue management
 
-## Project brief · Air travel
+[Project directory](../README.md)
 
-[Protect seats for later demand](01-air-travel/README.md)
+- **Finance** · [Reserve processing capacity for premium transfers](01-finance/README.md) · Brief
+- **Logistics** · [Reserve cargo space for late bookings](02-logistics/README.md) · Brief
 
 **Validation** — Compare revenue with first-come allocation.
 
-[Additional project brief](../PRACTICE.md#case-12)
+Private Mathematics repository · `operations-research/README.md`
 
-Study reference in the private Mathematics repository — `operations-research/README.md`.
-
-[Project directory](../README.md) · Next → [Pricing optimization](../13-pricing-optimization/README.md)
+[Next technique](../13-pricing-optimization/README.md)

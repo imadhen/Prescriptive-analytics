@@ -1,13 +1,12 @@
 # Robust optimization
 
-## Project brief · Transport
+[Project directory](../README.md)
 
-[Plan fleet capacity under uncertain demand](01-transport/README.md)
+- **Finance** · [Stress-test a reserve allocation](01-finance/README.md) · Brief
+- **Logistics** · [Plan fleet capacity under uncertain demand](02-logistics/README.md) · Brief
 
-**Validation** — Stress-test peak demand and vehicle outages.
+**Validation** — Check feasibility under simultaneous adverse shocks.
 
-[Additional project brief](../PRACTICE.md#case-07)
+Private Mathematics repository · `mathematical-optimization/README.md`
 
-Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
-
-[Project directory](../README.md) · Next → [Resource allocation](../08-resource-allocation/README.md)
+[Next technique](../08-resource-allocation/README.md)

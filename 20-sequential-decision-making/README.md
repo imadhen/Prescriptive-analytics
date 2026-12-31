@@ -1,13 +1,12 @@
 # Sequential decision making
 
-## Project brief · Maintenance
+[Project directory](../README.md)
 
-[Choose when to replace aging equipment](01-maintenance/README.md)
+- **Finance** · [Adjust reserves as payments clear](01-finance/README.md) · Brief
+- **Logistics** · [Revise replenishment as orders arrive](02-logistics/README.md) · Brief
 
-**Validation** — Compare lifetime costs against fixed replacement intervals.
+**Validation** — Compare cumulative costs against a fixed policy.
 
-[Additional project brief](../PRACTICE.md#case-20)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Sensitivity analysis](../21-sensitivity-analysis/README.md)
+[Next technique](../21-sensitivity-analysis/README.md)

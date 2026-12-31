@@ -1,16 +1,12 @@
 # Linear optimization
 
-## Worked projects
+[Project directory](../README.md)
 
-- [Production planning with two resources](01-production-planning/README.md) · Manufacturing
+- **Finance** · [Allocate a funding budget across two activities](01-finance/README.md) · Worked project
+- **Logistics** · [Allocate freight across two services](02-logistics/README.md) · Worked project
 
-## Project briefs
+**Validation** — Check resource usage and compare feasible corners.
 
-- [Marketing budget allocation](02-marketing-budget-allocation/README.md)
-- [Transportation cost minimization](03-transportation-cost-minimization/README.md)
-- [Workforce planning](04-workforce-planning/README.md)
-- [Agricultural resource allocation](05-agricultural-resource-allocation/README.md)
+Private Mathematics repository · `operations-research/README.md`
 
-Study reference in the private Mathematics repository — `operations-research/README.md`.
-
-[Project directory](../README.md) · Next → [Integer optimization](../03-integer-optimization/README.md)
+[Next technique](../03-integer-optimization/README.md)

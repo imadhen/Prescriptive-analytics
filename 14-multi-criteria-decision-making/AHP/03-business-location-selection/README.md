@@ -1,7 +1,5 @@
-# Business location selection
+# Choose a distribution hub
 
-Compare sites by access, rent and potential demand.
+[All AHP projects](../README.md) · Logistics · Project brief
 
-[All AHP cases](../README.md)
-
-Screen infeasible alternatives first. Record pairwise judgments and their sources, check consistency, then vary the most influential weight to find the point at which the ranking changes.
+Compare access to freight routes, lease costs and delivery coverage. Screen infeasible alternatives, record pairwise judgments, check consistency and vary the most influential weight to find a ranking reversal.

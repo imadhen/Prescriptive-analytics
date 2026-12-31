@@ -1,13 +1,12 @@
 # Multi objective optimization
 
-## Project brief · Logistics
+[Project directory](../README.md)
 
-[Balance delivery cost and emissions](01-logistics/README.md)
+- **Finance** · [Balance portfolio return and risk](01-finance/README.md) · Brief
+- **Logistics** · [Balance delivery cost and emissions](02-logistics/README.md) · Brief
 
-**Validation** — Report feasible trade-offs across emissions caps.
+**Validation** — Report feasible trade-offs across constraint levels.
 
-[Additional project brief](../PRACTICE.md#case-05)
+Private Mathematics repository · `mathematical-optimization/README.md`
 
-Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
-
-[Project directory](../README.md) · Next → [Stochastic optimization](../06-stochastic-optimization/README.md)
+[Next technique](../06-stochastic-optimization/README.md)

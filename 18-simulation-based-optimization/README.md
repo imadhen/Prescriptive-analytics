@@ -1,13 +1,12 @@
 # Simulation based optimization
 
-## Project brief · Transport
+[Project directory](../README.md)
 
-[Select ticket desk staffing by simulation](01-transport/README.md)
+- **Finance** · [Tune cash replenishment rules by simulation](01-finance/README.md) · Brief
+- **Logistics** · [Tune dock staffing by simulation](02-logistics/README.md) · Brief
 
-**Validation** — Compare queues using matched arrival streams.
+**Validation** — Compare policies using matched scenarios.
 
-[Additional project brief](../PRACTICE.md#case-18)
+Private Mathematics repository · `mathematical-optimization/README.md`
 
-Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
-
-[Project directory](../README.md) · Next → [Game theory](../19-game-theory/README.md)
+[Next technique](../19-game-theory/README.md)

@@ -1,13 +1,12 @@
 # Game theory
 
-## Project brief · Telecom
+[Project directory](../README.md)
 
-[Model pricing responses between competing providers](01-telecom/README.md)
+- **Finance** · [Model competing payment providers setting fees](01-finance/README.md) · Brief
+- **Logistics** · [Model competing carriers setting rates](02-logistics/README.md) · Brief
 
 **Validation** — Check unilateral deviations from proposed prices.
 
-[Additional project brief](../PRACTICE.md#case-19)
+Private Mathematics repository · `decision-theory/README.md`
 
-Study reference in the private Mathematics repository — `decision-theory/README.md`.
-
-[Project directory](../README.md) · Next → [Sequential decision making](../20-sequential-decision-making/README.md)
+[Next technique](../20-sequential-decision-making/README.md)

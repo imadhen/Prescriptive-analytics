@@ -1,13 +1,12 @@
 # Scheduling
 
-## Project brief · Healthcare operations
+[Project directory](../README.md)
 
-[Schedule clinic shifts](01-healthcare-operations/README.md)
+- **Finance** · [Schedule settlement processing shifts](01-finance/README.md) · Brief
+- **Logistics** · [Schedule warehouse picking shifts](02-logistics/README.md) · Brief
 
-**Validation** — Check skill coverage and rest constraints.
+**Validation** — Verify interval coverage and rest limits.
 
-[Additional project brief](../PRACTICE.md#case-10)
+Private Mathematics repository · `operations-research/README.md`
 
-Study reference in the private Mathematics repository — `operations-research/README.md`.
-
-[Project directory](../README.md) · Next → [Routing and transportation](../11-routing-and-transportation/README.md)
+[Next technique](../11-routing-and-transportation/README.md)

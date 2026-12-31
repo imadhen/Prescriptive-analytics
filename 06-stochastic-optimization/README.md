@@ -1,13 +1,12 @@
 # Stochastic optimization
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Order stock before seasonal demand is known](01-retail/README.md)
+- **Finance** · [Plan liquidity before withdrawals are known](01-finance/README.md) · Brief
+- **Logistics** · [Order stock before demand is known](02-logistics/README.md) · Brief
 
 **Validation** — Evaluate shortage costs on fresh scenarios.
 
-[Additional project brief](../PRACTICE.md#case-06)
+Private Mathematics repository · `mathematical-optimization/README.md`
 
-Study reference in the private Mathematics repository — `mathematical-optimization/README.md`.
-
-[Project directory](../README.md) · Next → [Robust optimization](../07-robust-optimization/README.md)
+[Next technique](../07-robust-optimization/README.md)

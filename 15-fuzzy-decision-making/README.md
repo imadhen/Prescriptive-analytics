@@ -1,13 +1,12 @@
 # Fuzzy decision making
 
-## Project brief · Engineering
+[Project directory](../README.md)
 
-[Evaluate sites using imprecise ratings](01-engineering/README.md)
+- **Finance** · [Evaluate credit portfolios with imprecise ratings](01-finance/README.md) · Brief
+- **Logistics** · [Evaluate depot sites with imprecise ratings](02-logistics/README.md) · Brief
 
 **Validation** — Vary membership functions and inspect ranking changes.
 
-[Additional project brief](../PRACTICE.md#case-15)
+Private Mathematics repository · `fuzzy-mathematics/README.md`
 
-Study reference in the private Mathematics repository — `fuzzy-mathematics/README.md`.
-
-[Project directory](../README.md) · Next → [Decision under uncertainty](../16-decision-under-uncertainty/README.md)
+[Next technique](../16-decision-under-uncertainty/README.md)
